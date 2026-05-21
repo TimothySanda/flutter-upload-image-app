@@ -1,16 +1,22 @@
-# tugasdadakan_uploadfilecamera
+# Flutter Upload Image App
 
-A new Flutter project.
+Simple Flutter Web application for uploading images to Supabase Storage.
 
-## Getting Started
+## Features
+- Upload image from gallery/file
+- Preview selected image
+- Upload image to Supabase Storage
+- Display uploaded image
 
-This project is a starting point for a Flutter application.
+## Technologies
+- Flutter
+- Supabase
+- File Picker
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Home Page
+![Home](screenshots/home.jpeg)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Upload Result
+![Upload](screenshots/bukti.jpeg)
